@@ -1,0 +1,9 @@
+target/
+.tools/
+.allure/
+.idea/
+.vscode/
+*.log
+*.iml
+*.tmp
+.DS_Store

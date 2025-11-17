@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ServeRest UI Suite" verbose="1" parallel="false">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.kevin.serverest.listeners.AllureTestListener"/>
+    </listeners>
+    <test name="Auth Tests">
+        <classes>
+            <class name="com.kevin.serverest.tests.CadastroTest"/>
+            <class name="com.kevin.serverest.tests.LoginTest"/>
+            <class name="com.kevin.serverest.tests.AuthNegativeTest"/>
+        </classes>
+    </test>
+</suite>
